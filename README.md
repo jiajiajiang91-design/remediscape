@@ -26,4 +26,8 @@ Original design: Jiajia Jiang and Ruijia Pei, The Bartlett, UCL, 2026. Digital t
 
 原设计：Jiajia Jiang、Ruijia Pei，伦敦大学学院巴特莱特建筑学院，2026 年。数字孪生：Jiajia Jiang。
 
-Weather: Open-Meteo. Map: OpenStreetMap contributors. 3D library: three.js, MIT licence (`three-license.txt`).
+Weather: Open-Meteo. Map: OpenStreetMap contributors. 3D library: three.js.
+
+The MIT licence in `third-party/three.js.txt` applies to three.js only. It does not cover the design, model, images or text of this project.
+
+`third-party/three.js.txt` 中的 MIT 许可只适用于 three.js，不包括本项目的设计、模型、图片和文字。
