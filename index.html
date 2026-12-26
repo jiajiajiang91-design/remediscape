@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RemediScape · 场地修复数字孪生</title>
+<meta name="description" content="伦敦东部一处原发电厂场地的三十年修复模拟。选择修复起点，查看土地和公共平台的开放过程。">
+<meta property="og:title" content="RemediScape · 场地修复数字孪生">
+<meta property="og:description" content="伦敦东部一处原发电厂场地的三十年修复模拟。选择修复起点，查看土地和公共平台的开放过程。">
+<meta property="og:image" content="img/open.jpg">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="font/ui.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app" data-screen="open">
+  <div id="scene"><canvas id="gl" tabindex="0" role="application"></canvas><div id="marks"></div><div id="barL" class="bar"></div><div id="barR" class="bar"></div><div id="toasts" role="status" aria-live="polite"></div><div id="leg" hidden></div><div id="tip" hidden></div></div>
+  <div id="strip"></div>
+  <aside id="panel"></aside>
+  <main id="page" tabindex="-1"></main>
+  <section id="open"></section>
+</div>
+<dialog id="dlg"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
