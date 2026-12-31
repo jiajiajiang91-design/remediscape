@@ -1,16 +1,16 @@
 # RemediScape
 
-**Site Remediation Digital Twin · 场地修复数字孪生**
+**Thirty years, four meetings · 三十年，四次会议**
 
 [Open the web page · 打开网页](https://jiajiajiang91-design.github.io/remediscape/)
 
-An interactive simulation of a former power station site in east London. The user decides where 100 movable shelters start work in years 0, 3, 6 and 9, then compares the result with two other sequences over thirty years.
+A public participation game about a former power station site in east London. The player chairs four meetings, in years 0, 3, 6 and 9, and decides where 100 movable shelters work next. Six fictional participants each have a place they want to reach or an issue they care about. After each decision, one of those still waiting asks the player for a reason. The result shows how long each person waited and compares the sequence with two others over thirty years.
 
-伦敦东部一处原发电厂场地的三十年修复模拟。使用者在第 0、3、6、9 年选择 100 套可移动膜棚的起点，再与另外两种修复顺序比较结果。
+以伦敦东部一处原发电厂场地为背景的公众参与游戏。使用者在第 0、3、6、9 年主持四次会议，决定 100 套可移动膜棚接下来从哪里开始修复。六位虚构的参与者各有想去的地方或关心的事，每次决定后，仍在等待的一位会要求说明理由。结果页列出每个人等了多久，并与另外两种修复顺序比较三十年的变化。
 
 | | English | 中文 |
 |---|---|---|
-| Time | About three minutes for one simulation | 完成一次模拟约三分钟 |
+| Time | About eight minutes for four meetings; progress is saved in the browser | 开完四次会议约八分钟，进度保存在浏览器里 |
 | Browser | Recent Chrome, Edge or Safari on a computer or phone | 电脑或手机上较新的 Chrome、Edge 或 Safari |
 | Language | Button in the upper right corner | 右上角按钮切换 |
 
